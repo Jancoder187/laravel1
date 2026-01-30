@@ -45,6 +45,7 @@ class TestController extends Controller
     {
         $test = Test::findOrFail($id);
         $test->delete();
+        
 
         return redirect()->route('tests.index');
     }
